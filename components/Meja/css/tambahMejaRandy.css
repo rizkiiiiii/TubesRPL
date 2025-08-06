@@ -1,0 +1,309 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins";
+}
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+    margin-left: 100px;
+    margin-bottom: 50px;
+    width: 190px;
+    align-items: center;  
+}
+
+.sidebar {  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #404040;
+  min-height: 100vh;
+  padding: 3rem 3rem;
+}
+.sidebar h1 {
+  font-family: "Orbitron", sans-serif;
+  color: #fff;
+}
+.sidebar ul li {
+  list-style-type: none;
+  margin-bottom: 3rem;
+}
+.sidebar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1rem;
+}
+.sidebar ul li a i {
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 2rem;
+  background-color: #27262c;
+  min-height: 100vh;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  align-items: normal;
+}
+
+.judul h2 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  /* float: right; */
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+  border-bottom: 2px solid #444;
+  padding-bottom: 0.5rem;
+}
+.search input[type="text"] {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #333;
+  color: white;
+  outline: none;
+  width: 250px;
+  margin-left: 85rem;
+  font-family: "Poppins";
+}
+.search .btn-lihatt {
+  margin-left: 90rem;
+  font-family: "Poppins";
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.search button {
+  font-family: "Poppins";
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search button:hover {
+  background-color: #004dd1;
+}
+
+.tabel {
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+
+  border-bottom: 1px solid #444;
+}
+
+th {
+  background-color: #333;
+  font-weight: 600;
+}
+
+td .btn-lihat {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  font-family: "Poppins";
+}
+td {
+  background-color: #fff;
+  color: #000000;
+}
+.btn-edit {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-lihat {
+  background-color: #ffc107;
+  color: black;
+}
+.btn {
+  display: flex;
+  margin-left: 100rem;
+}
+.btn-cetak {
+  font-family: "Poppins";
+  margin-top: 1rem;
+  background-color: red;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-edit {
+  font-family: "Poppins";
+  margin-top: 1rem;
+  background-color: #28a745;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-kembali {
+  font-family: "Poppins";
+  margin-top: 1rem;
+  background-color: red;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-buat {
+  font-family: "Poppins";
+  margin-top: 1rem;
+  background-color: #28a745;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* ubah */
+.form-container {
+  background-color: #3b3b3b;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 1200px;
+  /* width: 100%; */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  margin-top: 2rem;
+  margin-left: 10rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  color: #fff;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #ddd;
+  color: #333;
+  font-family: "Poppins";
+}
+
+.form-group input[disabled] {
+  background-color: #d3d3d3;
+  color: #777;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.form-group select {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #ddd;
+  color: #333;
+  font-family: "Poppins";
+  font-size: 1rem;
+  appearance: none;
+}
+
+.form-buttons .btn-edit {
+  background-color: #28a745;
+  color: white;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Poppins";
+}
+
+.form-buttons .btn-cetak {
+  background-color: red;
+  color: white;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end; /* Menyusun tombol ke kanan */
+    gap: 1rem; /* Jarak antar tombol */
+    margin-top: 1.5rem; /* Jarak atas */
+}
+
+.form-actions .btn-buat,
+.form-actions .btn-kembali {
+    margin: 0; /* Menghapus margin */
+    padding: 0.5rem 1rem; /* Padding yang konsisten */
+}
+
+.form-header {
+    gap: 1rem;
+    border-bottom: 2px solid #444;
+    padding-bottom: 0.5rem;
+}
+
+a {
+  text-decoration: none;
+}

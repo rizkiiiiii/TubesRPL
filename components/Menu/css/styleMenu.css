@@ -1,0 +1,243 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+    --sidebar-bg: #222;
+    --main-bg: #1a1a1a;
+    --panel-bg: #222;
+    --panel-inner: #2a2a2a;
+    --muted: #c0c0d0;
+    --white: #fff;
+    --blue: #0b5bff;
+    --green: #2ecc71;
+    --yellow: #f39c12;
+    --red: #e74c3c;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: "Poppins", sans-serif;
+    background: var(--main-bg);
+    color: var(--white);
+}
+
+/* Layout */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--sidebar-bg);
+    padding: 1.5rem 1rem;
+    width: 225px;
+    /* lebih kecil */
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #333;
+    width: 100%;
+}
+
+.logo-title {
+    font-family: "Orbitron", sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.logo-img {
+    width: 140px;
+    height: auto;
+}
+
+/* Menu */
+.sidebar-menu {
+    width: 100%;
+}
+
+.sidebar-menu ul {
+    list-style: none;
+}
+
+.sidebar-menu li {
+    margin-bottom: 1rem;
+}
+
+.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 1rem;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--white);
+}
+
+.sidebar-menu i {
+    font-size: 1.2rem;
+    margin-right: 12px;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2.5rem 3rem;
+    overflow-y: auto;
+    background: var(--main-bg);
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.main-title {
+    font-family: "Orbitron", sans-serif;
+    font-size: 2.2rem;
+}
+
+/* Search */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-container input {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #2f2f2f;
+    color: var(--white);
+    width: 300px;
+    outline: none;
+}
+
+.search-container input:focus {
+    background: #3a3a3a;
+}
+
+.btn {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Table Container */
+.table-container {
+    background: var(--panel-bg);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th {
+    background: #fff;
+    color: #111;
+    padding: 14px 16px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 16px;
+    background: var(--panel-inner);
+}
+
+tbody tr:hover {
+    background: #2f2f2f;
+}
+
+/* Status Badge */
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.status-success {
+    background: rgba(46, 204, 113, 0.12);
+    color: var(--green);
+}
+
+.status-pending {
+    background: rgba(243, 156, 18, 0.10);
+    color: var(--yellow);
+}
+
+.status-cancelled {
+    background: rgba(231, 76, 60, 0.10);
+    color: var(--red);
+}
+
+/* Action Buttons */
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    border: none;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+.btn-view {
+    background: #3498db;
+    color: white;
+}
+
+.btn-edit {
+    background: #2ecc71;
+    color: white;
+}
+
+.btn-delete {
+    background: #e74c3c;
+    color: white;
+}
+
+/* Tombol Tambah */
+.btn-add {
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-top: 10px;
+}

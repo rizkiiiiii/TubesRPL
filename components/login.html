@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SI-RERE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    
+        body {
+            background: #333030;
+            /* Change to gray */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+    
+        .login-container {
+            width: 100%;
+            max-width: 380px;
+            background: black;
+            /* Change to black */
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+            padding: 40px 30px;
+            position: relative;
+        }
+    
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+    
+        .and-symbol {
+            font-size: 32px;
+            font-weight: bold;
+            color: #4a6fcb;
+            margin-bottom: -15px;
+        }
+    
+        .title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #ffffff;
+            /* Change text color to white for contrast */
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: -5px;
+        }
+    
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+    
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+    
+        label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #ffffff;
+            /* Change label color to white */
+        }
+    
+        input {
+            padding: 14px;
+            border: 2px solid #e1e5eb;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+    
+        input:focus {
+            border-color: #4a6fcb;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(74, 111, 203, 0.2);
+        }
+    
+        .login-btn {
+            background: linear-gradient(to right, #4a6fcb, #6a11cb);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 10px;
+            box-shadow: 0 4px 10px rgba(106, 17, 203, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(106, 17, 203, 0.4);
+        }
+    
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #ffffff;
+            /* Change footer text color to white */
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+    
+        .decoration {
+            position: absolute;
+            height: 5px;
+            background: linear-gradient(to right, #4a6fcb, #6a11cb);
+            bottom: 0;
+            left: 0;
+            width: 100%;
+        }
+    
+        @media (max-width: 480px) {
+            .login-container {
+                padding: 30px 20px;
+            }
+    
+            .title {
+                font-size: 32px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="header">
+            <img src="asset/image/LOGO_PUTIH.png" alt="">
+            <div class="title">SI-RERE</div>
+        </div>
+
+        <form class="login-form">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukkan username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Masukkan password" required>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <div class="footer">
+            Created By Tari Suanggi
+        </div>
+    </div>
+</body>
+
+</html>

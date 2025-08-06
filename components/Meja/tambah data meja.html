@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SI-RERE - Tambah Data Meja</title>
+    <link rel="stylesheet" href="../Meja/css/tambahMejaRandy.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+            <h1>SI-RERE</h1>
+            <div class="logo"><img src="../assets/image/LOGO_PUTIH.png" alt="logo"></div>
+            <ul>
+                <li><a href="#"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-book-open"></i> Menu</a></li>
+                <li><a href="#"><i class="fas fa-chair"></i> Ketersediaan Meja</a></li>
+                <li><a href="#"><i class="fas fa-file-alt"></i> Pemesanan</a></li>
+                <li><a href="#"><i class="fas fa-dollar-sign"></i> Pembayaran</a></li>
+            </ul>
+        </div>
+    
+        <main class="main-content">
+            <h2 class="judul">Meja</h2>
+            
+            <header class="form-header">
+                <h3>Tambah Data Meja</h3>
+                <div class="form-actions">
+                    <button class="btn btn-buat">Buat</button>
+                    <button class="btn btn-kembali">Kembali</button>
+                </div>
+            </header>
+                <form>
+                    <div class="form-group">
+                        <label for="nomor-meja">Nomor Meja</label>
+                        <input type="text" id="nomor-meja" placeholder="--Nomor Meja--">
+                    </div>
+                    <div class="form-group">
+                        <label for="status-meja">Status Meja</label>
+                        <select id="status-meja">
+                            <option value="" disabled selected>--Pilih Status--</option>
+                            <option value="tersedia">Tersedia</option>
+                            <option value="terisi">Terisi</option>
+                            <option value="dibersihkan">Perlu Dibersihkan</option>
+                        </select>
+                    </div>
+                </form>
+        </main>
+
+    </div>
+</body>
+</html>
