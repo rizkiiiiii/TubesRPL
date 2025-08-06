@@ -1,5 +1,5 @@
 // dashboard-data.js (tahan banting, coba banyak kandidat untuk "pesanan")
-const API_BASE_ROOT = "http://localhost/RPLFull/components/API/api.php";
+const API_BASE_ROOT = "http://localhost/tubesrpl/components/API/api.php";
 // const API = (q) => `${API_BASE_ROOT}?${q}`;
 
 async function fetchRaw(queryOrResource) {
@@ -72,7 +72,7 @@ async function loadDashboard() {
   const pPelanggan = fetchArray('pelanggan');
 
   // candidates for orders resource
-  const orderCandidates = ['pesanan','pemesanan','orders','order_items','create_order','order'];
+  const orderCandidates = ['order_items','order'];
   // try all candidates (in parallel)
   const orderPromises = orderCandidates.map(c => fetchRaw(c));
   const [mejaRes, pembayaranRes, pelangganRes, ...orderRawResults] = await Promise.all([pMeja, pPembayaran, pPelanggan, ...orderPromises]);

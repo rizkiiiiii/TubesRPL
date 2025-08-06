@@ -146,16 +146,15 @@ switch ($resource) {
             $email   = $in['email'] ?? null;
             $telepon = $in['telepon'] ?? null;
             $alamat  = $in['alamat'] ?? null;
-            $gaji    = (float) ($in['gaji'] ?? 0);
             $id_role = isset($in['id_role']) ? (int) $in['id_role'] : null;
             if (! $nama) {
                 send(["error" => "nama_pegawai required"], 400);
             }
 
             // nama,email,telepon,alamat,gaji,id_role
-            $stmt = $conn->prepare("INSERT INTO pegawai (nama_pegawai,email,telepon,alamat,gaji,id_role) VALUES (?,?,?,?,?,?)");
+            $stmt = $conn->prepare("INSERT INTO pegawai (nama_pegawai,email,telepon,alamat,id_role) VALUES (?,?,?,?,?)");
             // s s s s d i
-            $stmt->bind_param("ssssdi", $nama, $email, $telepon, $alamat, $gaji, $id_role);
+            $stmt->bind_param("ssssi", $nama, $email, $telepon, $alamat, $id_role);
             if ($stmt->execute()) {
                 send(["id" => $stmt->insert_id], 201);
             }
@@ -172,10 +171,9 @@ switch ($resource) {
             $email   = $in['email'] ?? null;
             $telepon = $in['telepon'] ?? null;
             $alamat  = $in['alamat'] ?? null;
-            $gaji    = (float) ($in['gaji'] ?? 0);
             $id_role = isset($in['id_role']) ? (int) $in['id_role'] : null;
-            $stmt    = $conn->prepare("UPDATE pegawai SET nama_pegawai=?, email=?, telepon=?, alamat=?, gaji=?, id_role=? WHERE id_pegawai=?");
-            $stmt->bind_param("ssssdii", $nama, $email, $telepon, $alamat, $gaji, $id_role, $id);
+            $stmt    = $conn->prepare("UPDATE pegawai SET nama_pegawai=?, email=?, telepon=?, alamat=?, id_role=? WHERE id_pegawai=?");
+            $stmt->bind_param("ssssii", $nama, $email, $telepon, $alamat, $id_role, $id);
             if ($stmt->execute()) {
                 send(["status" => "ok"]);
             }
@@ -483,7 +481,10 @@ switch ($resource) {
 
     /* ================= PESANAN / CREATE ORDER ================= */
     case 'create_order':
-        if ($method !== 'POST') {
+        if ($method === 'GET') {
+            send(fetch_all_safe($conn, "SELECT * FROM pesanan"));
+
+        } elseif ($method === 'POST') {
             send(["error" => "Use POST for create_order"], 405);
         }
 
